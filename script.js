@@ -1,5 +1,5 @@
 /**
- * Espaço Vivência Psico - JavaScript
+ * Espaço VivênciaPsico - JavaScript
  * Handles: mobile navigation, theme toggle, scroll animations, FAQ accordion, form submission
  */
 

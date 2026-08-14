@@ -1,4 +1,4 @@
-"""Backend do formulário do Espaço Vivência Psico."""
+"""Backend do formulário do Espaço VivênciaPsico."""
 
 from __future__ import annotations
 
@@ -42,7 +42,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 logger = logging.getLogger("vivencia-psico")
 
 app = FastAPI(
-    title="Espaço Vivência Psico API",
+    title="Espaço VivênciaPsico API",
     description="API do formulário de solicitação de contato",
     version="2.0.0",
     docs_url=None if IS_PRODUCTION else "/docs",
@@ -208,7 +208,7 @@ def send_email(form_data: ContactForm) -> bool:
     """
 
     message = MIMEMultipart("alternative")
-    message["Subject"] = f"[Vivência Psico] Solicitação de {form_data.nome}"
+    message["Subject"] = f"[VivênciaPsico] Solicitação de {form_data.nome}"
     message["From"] = SMTP_USER
     message["To"] = TO_EMAIL
     message["Reply-To"] = str(form_data.email)
