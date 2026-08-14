@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 520" width="440" height="520">
+  <defs>
+    <linearGradient id="about-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0f5f5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e8f0f0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="440" height="520" fill="url(#about-bg)"/>
+  <circle cx="220" cy="180" r="70" fill="#4a7c7c" opacity="0.1"/>
+  <ellipse cx="220" cy="420" rx="110" ry="80" fill="#4a7c7c" opacity="0.08"/>
+  <text x="220" y="280" font-family="Georgia, serif" font-size="26" font-weight="500" fill="#4a7c7c" text-anchor="middle" opacity="0.6">Foto da psicóloga</text>
+  <text x="220" y="315" font-family="DM Sans, sans-serif" font-size="13" fill="#888899" text-anchor="middle" opacity="0.5">Dra. Marina Santos</text>
+</svg>

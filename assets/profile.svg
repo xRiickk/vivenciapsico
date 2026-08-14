@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <linearGradient id="profile" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#7c3aed;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#profile)"/>
+  <circle cx="200" cy="180" r="80" fill="#fff" opacity="0.15"/>
+  <circle cx="200" cy="350" r="120" fill="#fff" opacity="0.1"/>
+  <text x="200" y="290" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#fff" text-anchor="middle" opacity="0.9">Sua Foto</text>
+  <text x="200" y="330" font-family="Inter, sans-serif" font-size="16" fill="#fff" text-anchor="middle" opacity="0.6">Substitua este SVG</text>
+  <text x="200" y="355" font-family="Inter, sans-serif" font-size="12" fill="#fff" text-anchor="middle" opacity="0.5">por assets/profile.jpg</text>
+</svg>
