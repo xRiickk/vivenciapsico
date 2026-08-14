@@ -26,7 +26,7 @@ from pydantic import BaseModel, ConfigDict, ValidationError, field_validator
 
 
 BASE_DIR = Path(__file__).resolve().parent
-FRONTEND_DIR = BASE_DIR.parent
+FRONTEND_DIR = BASE_DIR.parent / "public"
 load_dotenv(BASE_DIR / ".env")
 
 APP_ENV = os.getenv("APP_ENV", "development").lower()
