@@ -476,9 +476,9 @@ p:last-child { margin-bottom: 0; }
 .nav {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   height: 100%;
-  gap: var(--space-xl);
+  gap: var(--space-md);
 }
 
 .nav__logo {
@@ -512,6 +512,7 @@ p:last-child { margin-bottom: 0; }
   display: flex;
   align-items: center;
   gap: var(--space-2xl);
+  margin-left: auto;
 }
 
 .nav__link {
@@ -567,7 +568,6 @@ p:last-child { margin-bottom: 0; }
   border: 1px solid var(--color-border);
   cursor: pointer;
   transition: all var(--transition-fast);
-  flex-shrink: 0;
   position: relative;
   flex-shrink: 0;
 }
@@ -1918,7 +1918,8 @@ p:last-child { margin-bottom: 0; }
 @media (max-width: 768px) {
   :root { --header-height: 72px; }
 
-  .nav__toggle { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; flex-shrink: 0; z-index: var(--z-fixed); }
+  .nav__toggle { order: 3; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-left: var(--space-xs); flex-shrink: 0; z-index: var(--z-fixed); }
+  .theme-toggle { order: 2; margin-left: auto; }
   .nav__toggle-icon { position: relative; width: 24px; height: 2px; background: var(--color-text-primary); transition: background var(--transition-fast); }
   .nav__toggle-icon::before, .nav__toggle-icon::after { content: ''; position: absolute; left: 0; width: 100%; height: 2px; background: var(--color-text-primary); transition: transform var(--transition-normal); }
   .nav__toggle-icon::before { top: -7px; }
