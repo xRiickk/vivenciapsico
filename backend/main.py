@@ -1,4 +1,4 @@
-"""Backend do formulário do Espaço Vivência Psico."""
+"""Backend do formulário do Espaço VivênciaPsico."""
 
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ from pydantic import BaseModel, ConfigDict, ValidationError, field_validator
 
 
 BASE_DIR = Path(__file__).resolve().parent
-FRONTEND_DIR = BASE_DIR.parent
+FRONTEND_DIR = BASE_DIR.parent / "public"
 load_dotenv(BASE_DIR / ".env")
 
 APP_ENV = os.getenv("APP_ENV", "development").lower()
@@ -42,7 +42,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 logger = logging.getLogger("vivencia-psico")
 
 app = FastAPI(
-    title="Espaço Vivência Psico API",
+    title="Espaço VivênciaPsico API",
     description="API do formulário de solicitação de contato",
     version="2.0.0",
     docs_url=None if IS_PRODUCTION else "/docs",
@@ -208,7 +208,7 @@ def send_email(form_data: ContactForm) -> bool:
     """
 
     message = MIMEMultipart("alternative")
-    message["Subject"] = f"[Vivência Psico] Solicitação de {form_data.nome}"
+    message["Subject"] = f"[VivênciaPsico] Solicitação de {form_data.nome}"
     message["From"] = SMTP_USER
     message["To"] = TO_EMAIL
     message["Reply-To"] = str(form_data.email)
